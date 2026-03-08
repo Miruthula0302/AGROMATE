@@ -1,0 +1,27 @@
+SOIL ANALYSIS REPORT
+Agricultural Testing Laboratory
+Report Date: January 2025
+
+Sample Information:
+- Sample ID: AGR-2025-001
+- Location: Farm Block A
+- Depth: 0-20 cm
+- Collection Date: January 10, 2025
+
+Soil Properties:
+pH: 6.5
+Organic Matter: 3.2%
+Nitrogen (N): 45 ppm
+Phosphorus (P): 25 mg/kg
+Potassium (K): 180 ppm
+Soil Texture: Clay Loam
+Moisture Content: 18%
+
+Recommendations:
+- Suitable for wheat cultivation
+- Consider nitrogen supplementation
+- Good organic matter content
+- pH is optimal for most crops
+
+Tested by: Agricultural Extension Service
+Laboratory Certified: ISO 17025
